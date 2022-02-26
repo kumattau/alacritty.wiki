@@ -12,8 +12,7 @@ alacritty for windows can be built using msys2/ucrt64 environment.
 
 (msys2/ucrt64)
 ```
-pacman -Syu
-pacman -S git mingw-w64-ucrt-x86_64-clang mingw-w64-ucrt-x86_64-rust
+pacman -S mingw-w64-ucrt-x86_64-rust
 ```
 
 ## Build conpty.dll and OpenConsole.exe
