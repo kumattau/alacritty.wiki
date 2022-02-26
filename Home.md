@@ -17,6 +17,8 @@ pacman -S mingw-w64-ucrt-x86_64-rust
 
 ## Build conpty.dll and OpenConsole.exe
 
+https://github.com/microsoft/terminal#prerequisites
+
 https://github.com/microsoft/terminal#building-the-code
 
 (PowerShell 7 or later)
