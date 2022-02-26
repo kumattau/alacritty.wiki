@@ -43,7 +43,7 @@ git clone https://github.com/alacritty/alacritty.git
 cd alacrity
 git remote add fredizzimo https://github.com/fredizzimo/alacritty
 git fetch fredizzimo
-git merge fredizzimo/add_openconsole_support
+git cherry-pick fredizzimo/add_openconsole_support
 cargo build --release
 ```
 
