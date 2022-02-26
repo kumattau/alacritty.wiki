@@ -21,7 +21,7 @@ pacman -S git mingw-w64-ucrt-x86_64-clang mingw-w64-ucrt-x86_64-rust
 https://github.com/microsoft/terminal#building-the-code
 
 (PowerShell 7 or later)
-```shell
+```
 git clone https://github.com/microsoft/terminal
 cd terminal
 git submodule update --init --recursive
