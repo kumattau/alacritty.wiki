@@ -45,6 +45,16 @@ winget install --id msys2.msys2 --source winget
 pacman -S mingw-w64-ucrt-x86_64-rust
 ```
 
+You can use git and ssh for Windows by the following settings.
+
+(msys2)
+```
+cat <<EOF >> ~/.bashrc
+export PATH="/c/Program Files/Git/cmd:$PATH"
+export PATH="/c/Windows/System32/OpenSSH:$PATH"
+EOF
+```
+
 ## Build conpty.dll and OpenConsole.exe
 
 * https://github.com/microsoft/terminal#prerequisites
