@@ -15,6 +15,7 @@ winget install --id Microsoft.Powershell --source winget
 
 * https://git-scm.com/download/win
 
+(PowerShell)
 ```
 winget install --id Git.Git -e --source winget
 ```
