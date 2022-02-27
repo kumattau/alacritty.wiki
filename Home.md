@@ -43,7 +43,7 @@ pacman -S mingw-w64-ucrt-x86_64-rust
 * https://github.com/microsoft/terminal#prerequisites
 * https://github.com/microsoft/terminal#building-the-code
 
-Note: `/p:configuration=release` should be added, otherwise some `_RTC_XXX` unresolved link errors occur.
+`/p:configuration=release` should be added, otherwise some `_RTC_XXX` unresolved link errors occur.
 
 (PowerShell)
 ```
