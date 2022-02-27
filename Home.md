@@ -31,13 +31,14 @@ You should add `%USERPROFILE%\.cargo\bin` to `PATH` environment variable.
 
 Or, alacritty for windows can be built using msys2/ucrt64 environment.
 
-* https://www.msys2.org/docs/environments/
+* https://www.msys2.org/
 
 (PowerShell)
 ```
 winget install --id msys2.msys2 --source winget
 ```
 
+* https://www.msys2.org/docs/environments/
 
 (msys2/ucrt64)
 ```
