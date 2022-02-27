@@ -2,13 +2,35 @@ Welcome to the alacritty wiki!
 
 # Local ConPTY Support
 
-https://github.com/alacritty/alacritty/pull/4501
+* https://github.com/alacritty/alacritty/pull/4501
 
-## Install msys2/ucrt64
+## Install PowerShell 7 or later
 
-https://www.msys2.org/docs/environments/
+(PowerShell)
+```
+winget install --id Microsoft.Powershell --source winget
+```
 
-alacritty for windows can be built using msys2/ucrt64 environment.
+## Install Git for Windows
+
+* https://git-scm.com/download/win
+
+```
+winget install --id Git.Git -e --source winget
+```
+
+You should add `C:\Program Files\Git\cmd` to `PATH` enviornment variable.
+
+## Install rust
+
+* https://visualstudio.microsoft.com/ja/visual-cpp-build-tools/
+* https://www.rust-lang.org/ja/tools/install
+
+You should add `%USERPROFILE%\.cargo\bin` to `PATH` environment variable.
+
+Or, alacritty for windows can be built using msys2/ucrt64 environment.
+
+* https://www.msys2.org/docs/environments/
 
 (msys2/ucrt64)
 ```
@@ -17,11 +39,10 @@ pacman -S mingw-w64-ucrt-x86_64-rust
 
 ## Build conpty.dll and OpenConsole.exe
 
-https://github.com/microsoft/terminal#prerequisites
+* https://github.com/microsoft/terminal#prerequisites
+* https://github.com/microsoft/terminal#building-the-code
 
-https://github.com/microsoft/terminal#building-the-code
-
-(PowerShell 7 or later)
+(PowerShell)
 ```
 git clone https://github.com/microsoft/terminal
 cd terminal
@@ -35,9 +56,9 @@ conpty.dll and OpenConsole.exe have been built in `bin\x64\Release`.
 
 ## Build alacritty
 
-https://github.com/alacritty/alacritty/pull/4501#issuecomment-761687620
+* https://github.com/alacritty/alacritty/pull/4501#issuecomment-761687620
 
-(msys2/ucrt64)
+(rust)
 ```
 git clone https://github.com/alacritty/alacritty.git
 cd alacrity
