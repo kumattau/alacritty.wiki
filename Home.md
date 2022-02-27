@@ -33,6 +33,12 @@ Or, alacritty for windows can be built using msys2/ucrt64 environment.
 
 * https://www.msys2.org/docs/environments/
 
+(PowerShell)
+```
+winget install --id msys2.msys2 --source winget
+```
+
+
 (msys2/ucrt64)
 ```
 pacman -S mingw-w64-ucrt-x86_64-rust
