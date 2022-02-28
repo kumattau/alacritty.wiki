@@ -24,21 +24,27 @@ You should add `C:\Program Files\Git\cmd` to `PATH` enviornment variable.
 
 ## Install rust
 
+### x86_64-pc-windows-msvc
+
 * https://visualstudio.microsoft.com/ja/visual-cpp-build-tools/
 * https://www.rust-lang.org/ja/tools/install
 
 You should add `%USERPROFILE%\.cargo\bin` to `PATH` environment variable.
 
+### mingw-w64-ucrt-x86_64-rust (alternative)
+
 Or, alacritty for windows can be built using msys2/ucrt64 environment.
 
 * https://www.msys2.org/
+* https://www.msys2.org/docs/environments/
+
+* pros: ucrt64 version does not require VCRUNTIME140.dll.
+* cons: binary size is large compared to msvc version (ucrt64 version: 14MB, msvc version: 4MB).
 
 (PowerShell)
 ```
 winget install --id msys2.msys2 --source winget
 ```
-
-* https://www.msys2.org/docs/environments/
 
 (msys2/ucrt64)
 ```
