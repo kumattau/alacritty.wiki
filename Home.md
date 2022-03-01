@@ -1,5 +1,22 @@
 Welcome to the alacritty wiki!
 
+# Build debian package
+
+(prepare)
+```
+cargo install cargo-deb
+```
+
+(build)
+```
+cargo deb -p alacritty
+```
+
+(build and install)
+```
+cargo deb --install -p alacritty
+```
+
 # Local ConPTY Support
 
 * https://github.com/alacritty/alacritty/pull/4501
