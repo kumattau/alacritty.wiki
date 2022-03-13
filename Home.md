@@ -117,3 +117,7 @@ alacrity has been built in `target\release`.
 
 * copy conpty.dll and OpenConsole.exe to the directory where alacritty.exe is located.
 * run alacritty.exe
+
+## Alternative conpty.dll and OpenConsole.exe
+
+* https://github.com/wez/wezterm/tree/main/assets/windows/conhost
